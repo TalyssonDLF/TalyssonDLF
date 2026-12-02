@@ -58,7 +58,7 @@ Projetos públicos que representam diferentes áreas do meu aprendizado e desenv
 | **[Astral — Unsupervised Clustering](https://github.com/TalyssonDLF/astral_unsupervised_clustering)** | Análise experimental de sequências de proteínas com descritores esparsos, SVD, 6 métodos de clusterização, métricas e gráficos. | Python · scikit-learn |
 | **[VaultGuard](https://github.com/TalyssonDLF/VaultGuard)** | Backend experimental de cadastro e login com Argon2, JWT, Prisma e PostgreSQL. Inclui documentação dos cuidados de segurança pendentes. | NestJS · TypeScript · PostgreSQL |
 | **[AES em C](https://github.com/TalyssonDLF/AES-em-C)** | Implementação educacional do AES-256-CBC com operações de cifra, decifra e documentação das limitações de segurança. | C · Criptografia |
-| **[Capivarinha 2.0](https://github.com/TalyssonDLF/Capivarinha-2.0)** | Estrutura inicial full stack com frontend e backend separados; evolução funcional ainda em andamento. | React · TypeScript · NestJS |
+| **[Wine Classifier](https://github.com/TalyssonDLF/Wine-Classifier)** | Classificação da qualidade de vinhos a partir de medidas físico-químicas, com comparação de quatro modelos, validação cruzada e métricas por classe. | Python · pandas · scikit-learn |
 
 > **Transparência técnica:** os projetos têm diferentes níveis de maturidade. Cada repositório agora contém documentação sobre o que está implementado, como explorar o código e o que ainda precisa evoluir.
 
